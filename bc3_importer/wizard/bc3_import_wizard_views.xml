@@ -12,6 +12,7 @@
                             widget="binary"
                             filename="bc3_file_name"
                         />
+                        <field name="bc3_file_name" invisible="1" />
                         <field name="partner_id" required="1" />
                         <!--<field name="project_id"/>-->
                     </group>
